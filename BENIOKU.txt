@@ -1,0 +1,13 @@
+Hangeul – Korece çalışma rehberi (PWA)
+
+Bu klasördeki dosyaların hepsini, klasör yapısını bozmadan bir web sunucusuna yükle
+(örneğin GitHub Pages ya da Netlify). Ayrıntılı adımlar sohbette anlatıldı.
+
+Dosyalar:
+  index.html             Rehberin kendisi
+  manifest.webmanifest   Uygulama adı, rengi ve simgeleri
+  sw.js                  İnternetsiz çalışmayı sağlar
+  icons/                 Ana ekran simgeleri
+
+Rehberi güncellediğinde: yeni index.html dosyasını eskisinin yerine yükle ve
+sw.js içindeki VERSION satırındaki numarayı bir artır (hangeul-v1 -> hangeul-v2).
