@@ -1,6 +1,6 @@
 // Hangeul rehberi – internetsiz çalışma (service worker)
 // Rehberi güncellediğinde aşağıdaki sürüm numarasını bir artır.
-const VERSION = 'hangeul-v1';
+const VERSION = 'hangeul-v2';
 const CORE = [
   './',
   './index.html',
