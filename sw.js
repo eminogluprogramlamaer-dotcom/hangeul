@@ -1,6 +1,7 @@
 // Hangeul rehberi – internetsiz çalışma (service worker)
 // Rehberi güncellediğinde aşağıdaki sürüm numarasını bir artır.
-const VERSION = 'hangeul-v6';
+// Aynı sitede başka rehberler de olabilir: yalnızca 'hangeul-' ile başlayan eski önbellekler silinir.
+const VERSION = 'hangeul-v7';
 const CORE = [
   './',
   './index.html',
@@ -18,7 +19,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => k.startsWith('hangeul-') && k !== VERSION && k !== VERSION + '-fonts').map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
